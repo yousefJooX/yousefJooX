@@ -1,5 +1,19 @@
 # Setup checklist
 
+## Animated profile (current README)
+
+- `tools/build_cards.py` renders every card in `assets/` (banner, stats, stack, terminal, project cards, activity, pulse) from live GitHub data. Standard library only.
+- Edit the text at the top of that file (`ROLE`, `FEATURED`, `STACK`, `NOW`) to change what the cards say.
+- Run locally: `GITHUB_TOKEN=$(gh auth token) python3 tools/build_cards.py`
+- `.github/workflows/update-cards.yml` re-renders the cards every 12 hours.
+- `.github/workflows/profile-3d.yml` builds the 3D contribution terrain once a day; run it once by hand after the first push.
+- Repo Settings > Actions > General > Workflow permissions must be **Read and write**.
+
+---
+
+## Older notes (previous banner)
+
+
 ## 1. Upload the prepared files
 
 Copy `README.md`, `assets/dark.svg`, `assets/light.svg`, and `.github/workflows/snake.yml` into the `main` branch of `yousefJooX/yousefJooX`.

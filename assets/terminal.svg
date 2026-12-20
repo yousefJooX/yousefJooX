@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1424"/><stop offset="1" stop-color="#060a14"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  
+  <style>
+  .t { font-family:-apple-system,'Segoe UI','Inter','Noto Sans','Noto Sans Arabic',Helvetica,Arial,sans-serif; fill:#F8FAFC; }
+  .m { font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace; }
+  .pulse { animation: pulse 3.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { stroke-opacity:.3; } 50% { stroke-opacity:.95; } }
+  .tw { animation: tw 2.8s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity:1; } 50% { opacity:.25; } }
+  .sweep { animation: sweep 6s ease-in-out infinite; }
+  @keyframes sweep { 0% { transform:translateX(-200px); } 60%,100% { transform:translateX(1200px); } }
+  .flow { stroke-dasharray: 10 90; animation: flow 3.6s linear infinite; }
+  @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+  .spin { transform-box: fill-box; transform-origin: center; animation: spin 24s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</defs>
+<clipPath id="clip"><rect width="1000" height="300" rx="14"/></clipPath>
+<g clip-path="url(#clip)">
+  <rect width="1000" height="300" fill="url(#bg)"/>
+  
+  <rect width="140" height="300" fill="url(#sheen)" class="sweep"/>
+</g>
+<rect x=".75" y=".75" width="998.5" height="298.5" rx="13.5" fill="none" stroke="#1e293b" stroke-width="1.2" class="pulse"/>
+<rect width="1000" height="34" fill="#0b1120" clip-path="url(#clip)"/>
+<circle cx="22" cy="17" r="5.5" fill="#ff5f57"/><circle cx="40" cy="17" r="5.5" fill="#febc2e"/><circle cx="58" cy="17" r="5.5" fill="#28c840"/>
+<text x="500" y="21" class="m" font-size="11.5" fill="#64748B" text-anchor="middle">yousefJooX@cachyos: ~ — fastfetch</text>
+<text x="392" y="62" class="m" font-size="13" fill="#10B981">❯ <tspan fill="#F8FAFC">fastfetch --profile</tspan><tspan fill="#22D3EE" class="tw"> ▌</tspan></text>
+<g transform="translate(70,70)" stroke-linecap="round">
+  <line x1="120" y1="0" x2="120" y2="22" stroke="#FFB547" stroke-width="2"/>
+  <circle cx="120" cy="0" r="5" fill="#FFB547" class="tw"/>
+  <rect x="40" y="22" width="160" height="120" rx="22" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="62" y="48" width="116" height="52" rx="12" fill="#060a14" stroke="#A78BFA" stroke-width="1.5"/>
+  <circle cx="94" cy="74" r="9" fill="#22D3EE"><animate attributeName="r" values="9;9;1;9;9" keyTimes="0;.46;.5;.54;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="146" cy="74" r="9" fill="#22D3EE"><animate attributeName="r" values="9;9;1;9;9" keyTimes="0;.46;.5;.54;1" dur="4s" repeatCount="indefinite"/></circle>
+  <path d="M96 118 Q120 130 144 118" fill="none" stroke="#FFB547" stroke-width="2"/>
+  <line x1="28" y1="70" x2="40" y2="70" stroke="#22D3EE" stroke-width="2"/><line x1="200" y1="70" x2="212" y2="70" stroke="#22D3EE" stroke-width="2"/>
+  <rect x="20" y="58" width="8" height="24" rx="3" fill="#A78BFA"/><rect x="212" y="58" width="8" height="24" rx="3" fill="#A78BFA"/>
+  <text x="120" y="176" class="m" font-size="11" fill="#64748B" text-anchor="middle" letter-spacing="2">BOOTING… OK</text>
+</g><text x="392" y="92" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">user  </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC">yousefJooX@cachyos</tspan></text><text x="392" y="114" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">role  </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC">IoT &amp; AI Developer @ VoltX</tspan></text><text x="392" y="136" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">study </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC">Robotics &amp; AI · final year (2026)</tspan></text><text x="392" y="158" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">os    </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC">CachyOS · zsh · Neovim</tspan></text><text x="392" y="180" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">gpu   </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC">RTX 4050 · CUDA</tspan></text><text x="392" y="202" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">langs </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC">Python, Jupyter Notebook, JavaScript</tspan></text><text x="392" y="224" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">since </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC">GitHub member since 2023</tspan></text><text x="392" y="246" class="m" font-size="13"><tspan fill="#FFB547" font-weight="700">motto </tspan><tspan fill="#64748B">  ›  </tspan><tspan fill="#F8FAFC" direction="rtl" unicode-bidi="embed">من بغى الدح ما يقول أح</tspan></text><rect x="392" y="272" width="20" height="10" rx="2" fill="#22D3EE"/><rect x="418" y="272" width="20" height="10" rx="2" fill="#A78BFA"/><rect x="444" y="272" width="20" height="10" rx="2" fill="#FFB547"/><rect x="470" y="272" width="20" height="10" rx="2" fill="#10B981"/><rect x="496" y="272" width="20" height="10" rx="2" fill="#FB7185"/><rect x="522" y="272" width="20" height="10" rx="2" fill="#94A3B8"/><rect x="548" y="272" width="20" height="10" rx="2" fill="#F8FAFC"/>
+</svg>

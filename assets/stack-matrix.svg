@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1424"/><stop offset="1" stop-color="#060a14"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#FFB547"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  
+  <style>
+  .t { font-family:-apple-system,'Segoe UI','Inter','Noto Sans','Noto Sans Arabic',Helvetica,Arial,sans-serif; fill:#F8FAFC; }
+  .m { font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace; }
+  .pulse { animation: pulse 3.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { stroke-opacity:.3; } 50% { stroke-opacity:.95; } }
+  .tw { animation: tw 2.8s ease-in-out infinite; }
+  @keyframes tw { 0%,100% { opacity:1; } 50% { opacity:.25; } }
+  .sweep { animation: sweep 6s ease-in-out infinite; }
+  @keyframes sweep { 0% { transform:translateX(-200px); } 60%,100% { transform:translateX(1200px); } }
+  .flow { stroke-dasharray: 10 90; animation: flow 3.6s linear infinite; }
+  @keyframes flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+  .spin { transform-box: fill-box; transform-origin: center; animation: spin 24s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</defs>
+<g transform="translate(8,8)">
+  <rect width="236" height="220" rx="14" fill="url(#bg)" stroke="#22D3EE" stroke-opacity=".45" class="pulse" style="animation-delay:0.0s"/>
+  <rect x="0" y="0" width="236" height="3" rx="1.5" fill="#22D3EE" opacity=".8"/>
+  <text x="20" y="34" class="m" font-size="11" font-weight="700" letter-spacing="2" fill="#22D3EE">COMPUTER VISION</text>
+  <text x="20" y="64" class="t" font-size="13" fill="#F8FAFC">PyTorch</text>
+  <rect x="20" y="73" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="73" width="172" height="5" rx="2.5" fill="#22D3EE">
+    <animate attributeName="width" from="0" to="172" dur="1.4s" begin="0.00s" fill="freeze"/></rect><text x="20" y="104" class="t" font-size="13" fill="#F8FAFC">OpenCV</text>
+  <rect x="20" y="113" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="113" width="176" height="5" rx="2.5" fill="#22D3EE">
+    <animate attributeName="width" from="0" to="176" dur="1.4s" begin="0.15s" fill="freeze"/></rect><text x="20" y="144" class="t" font-size="13" fill="#F8FAFC">MediaPipe</text>
+  <rect x="20" y="153" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="153" width="167" height="5" rx="2.5" fill="#22D3EE">
+    <animate attributeName="width" from="0" to="167" dur="1.4s" begin="0.30s" fill="freeze"/></rect><text x="20" y="184" class="t" font-size="13" fill="#F8FAFC">YOLOv11</text>
+  <rect x="20" y="193" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="193" width="161" height="5" rx="2.5" fill="#22D3EE">
+    <animate attributeName="width" from="0" to="161" dur="1.4s" begin="0.45s" fill="freeze"/></rect>
+</g><g transform="translate(256,8)">
+  <rect width="236" height="220" rx="14" fill="url(#bg)" stroke="#A78BFA" stroke-opacity=".45" class="pulse" style="animation-delay:0.6s"/>
+  <rect x="0" y="0" width="236" height="3" rx="1.5" fill="#A78BFA" opacity=".8"/>
+  <text x="20" y="34" class="m" font-size="11" font-weight="700" letter-spacing="2" fill="#A78BFA">NLP · RAG · LLMs</text>
+  <text x="20" y="64" class="t" font-size="13" fill="#F8FAFC">Transformers</text>
+  <rect x="20" y="73" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="73" width="157" height="5" rx="2.5" fill="#A78BFA">
+    <animate attributeName="width" from="0" to="157" dur="1.4s" begin="0.00s" fill="freeze"/></rect><text x="20" y="104" class="t" font-size="13" fill="#F8FAFC">LangChain</text>
+  <rect x="20" y="113" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="113" width="153" height="5" rx="2.5" fill="#A78BFA">
+    <animate attributeName="width" from="0" to="153" dur="1.4s" begin="0.15s" fill="freeze"/></rect><text x="20" y="144" class="t" font-size="13" fill="#F8FAFC">FAISS</text>
+  <rect x="20" y="153" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="153" width="147" height="5" rx="2.5" fill="#A78BFA">
+    <animate attributeName="width" from="0" to="147" dur="1.4s" begin="0.30s" fill="freeze"/></rect><text x="20" y="184" class="t" font-size="13" fill="#F8FAFC">FastAPI</text>
+  <rect x="20" y="193" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="193" width="165" height="5" rx="2.5" fill="#A78BFA">
+    <animate attributeName="width" from="0" to="165" dur="1.4s" begin="0.45s" fill="freeze"/></rect>
+</g><g transform="translate(504,8)">
+  <rect width="236" height="220" rx="14" fill="url(#bg)" stroke="#FFB547" stroke-opacity=".45" class="pulse" style="animation-delay:1.2s"/>
+  <rect x="0" y="0" width="236" height="3" rx="1.5" fill="#FFB547" opacity=".8"/>
+  <text x="20" y="34" class="m" font-size="11" font-weight="700" letter-spacing="2" fill="#FFB547">EMBEDDED · IoT</text>
+  <text x="20" y="64" class="t" font-size="13" fill="#F8FAFC">ESP32</text>
+  <rect x="20" y="73" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="73" width="169" height="5" rx="2.5" fill="#FFB547">
+    <animate attributeName="width" from="0" to="169" dur="1.4s" begin="0.00s" fill="freeze"/></rect><text x="20" y="104" class="t" font-size="13" fill="#F8FAFC">FreeRTOS</text>
+  <rect x="20" y="113" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="113" width="157" height="5" rx="2.5" fill="#FFB547">
+    <animate attributeName="width" from="0" to="157" dur="1.4s" begin="0.15s" fill="freeze"/></rect><text x="20" y="144" class="t" font-size="13" fill="#F8FAFC">C / C++</text>
+  <rect x="20" y="153" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="153" width="165" height="5" rx="2.5" fill="#FFB547">
+    <animate attributeName="width" from="0" to="165" dur="1.4s" begin="0.30s" fill="freeze"/></rect><text x="20" y="184" class="t" font-size="13" fill="#F8FAFC">ROS 2</text>
+  <rect x="20" y="193" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="193" width="122" height="5" rx="2.5" fill="#FFB547">
+    <animate attributeName="width" from="0" to="122" dur="1.4s" begin="0.45s" fill="freeze"/></rect>
+</g><g transform="translate(752,8)">
+  <rect width="236" height="220" rx="14" fill="url(#bg)" stroke="#10B981" stroke-opacity=".45" class="pulse" style="animation-delay:1.7999999999999998s"/>
+  <rect x="0" y="0" width="236" height="3" rx="1.5" fill="#10B981" opacity=".8"/>
+  <text x="20" y="34" class="m" font-size="11" font-weight="700" letter-spacing="2" fill="#10B981">TOOLING</text>
+  <text x="20" y="64" class="t" font-size="13" fill="#F8FAFC">Python</text>
+  <rect x="20" y="73" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="73" width="180" height="5" rx="2.5" fill="#10B981">
+    <animate attributeName="width" from="0" to="180" dur="1.4s" begin="0.00s" fill="freeze"/></rect><text x="20" y="104" class="t" font-size="13" fill="#F8FAFC">Linux</text>
+  <rect x="20" y="113" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="113" width="172" height="5" rx="2.5" fill="#10B981">
+    <animate attributeName="width" from="0" to="172" dur="1.4s" begin="0.15s" fill="freeze"/></rect><text x="20" y="144" class="t" font-size="13" fill="#F8FAFC">n8n</text>
+  <rect x="20" y="153" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="153" width="167" height="5" rx="2.5" fill="#10B981">
+    <animate attributeName="width" from="0" to="167" dur="1.4s" begin="0.30s" fill="freeze"/></rect><text x="20" y="184" class="t" font-size="13" fill="#F8FAFC">Git</text>
+  <rect x="20" y="193" width="196" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="20" y="193" width="169" height="5" rx="2.5" fill="#10B981">
+    <animate attributeName="width" from="0" to="169" dur="1.4s" begin="0.45s" fill="freeze"/></rect>
+</g>
+</svg>
