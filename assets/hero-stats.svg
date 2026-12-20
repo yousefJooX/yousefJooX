@@ -24,7 +24,7 @@
   <circle cx="206" cy="30" r="14" fill="none" stroke="#22D3EE" stroke-opacity=".35" stroke-dasharray="2 4" class="spin"/>
   <circle cx="206" cy="30" r="3" fill="#22D3EE" class="tw"/>
   <text x="22" y="36" class="m" font-size="11" font-weight="700" letter-spacing="2.5" fill="#22D3EE">CONTRIBUTIONS</text>
-  <text x="20" y="94" class="t" font-size="48" font-weight="800" letter-spacing="-1">348</text>
+  <text x="20" y="94" class="t" font-size="48" font-weight="800" letter-spacing="-1">349</text>
   <text x="22" y="118" class="m" font-size="10" fill="#64748B" letter-spacing="1">last 12 months</text>
 </g><g transform="translate(256,8)">
   <rect width="236" height="134" rx="14" fill="url(#bg)" stroke="#A78BFA" stroke-opacity=".5" class="pulse" style="animation-delay:0.5s"/>
